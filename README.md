@@ -1,2 +1,2 @@
-# LeadDataSorter_
-LeadDataSorter trial installer and download page
+# LeadDataSorter
+Lead Sorting and verification application
